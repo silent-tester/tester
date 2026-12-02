@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Eraser Clone — AI-powered diagramming for engineering teams</title>
+<link rel="stylesheet" href="landing.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 22'><polygon points='1,20 9,2 15,2 7,20' fill='%23F45B5B'/><polygon points='13,20 21,2 27,2 19,20' fill='%233B82F6'/></svg>" />
+</head>
+<body>
+
+<nav id="topnav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 22" width="26" height="18"><polygon points="1,20 9,2 15,2 7,20" fill="#F45B5B"/><polygon points="13,20 21,2 27,2 19,20" fill="#3B82F6"/></svg>
+      <span>eraser</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features">Product</a>
+      <a href="#agents">Agents</a>
+      <a href="#microsites">Microsites</a>
+      <a href="#enterprise">Enterprise</a>
+      <a href="#cta">Pricing</a>
+    </div>
+    <div class="nav-actions">
+      <a class="btn ghost" href="app.html">Log in</a>
+      <a class="btn primary" href="app.html">Try free</a>
+    </div>
+  </div>
+</nav>
+
+<header id="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <a class="pill-badge reveal" href="#agents">
+      <span class="dot"></span> New — drive the canvas from agents via MCP
+      <svg viewBox="0 0 24 24" width="12" height="12"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </a>
+    <h1 class="reveal">AI-powered diagrams,<br/>from prompt to production</h1>
+    <p class="sub reveal">Describe what you need and get clean, fully laid-out diagrams in seconds — then refine every pixel on an infinite canvas built for engineering teams.</p>
+    <div class="hero-cta reveal">
+      <a class="btn primary big" href="app.html">Try free — no signup</a>
+      <a class="btn ghost big" href="#features">See how it works</a>
+    </div>
+
+    <div class="promptbar reveal" role="presentation">
+      <div class="pb-tabs"><span class="on">Canvas</span><span>Share</span></div>
+      <div class="pb-input">
+        <svg class="spark" viewBox="0 0 24 24" width="16" height="16"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4L12 2z" fill="currentColor"/></svg>
+        <span class="pb-text"><span id="typed"></span><span class="caret"></span></span>
+        <span class="pb-chip">GPT-5</span>
+        <button class="pb-send" title="Generate">
+          <svg viewBox="0 0 24 24" width="15" height="15"><path d="M12 19V5m0 0l-6 6m6-6l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="browser reveal">
+      <div class="browser-bar">
+        <span class="bdot r"></span><span class="bdot y"></span><span class="bdot g"></span>
+        <span class="url">app.eraser-clone.dev</span>
+      </div>
+      <iframe src="app.html" title="Live canvas demo" loading="eager"></iframe>
+    </div>
+  </div>
+</header>
+
+<section id="logos">
+  <div class="wrap">
+    <p class="eyebrow">Trusted by architecture and platform teams at</p>
+    <div class="marquee">
+      <div class="track" id="logoTrack">
+        <span>NEXLIFY</span><span>Corevance</span><span>DATASPIRE</span><span>quantek</span><span>Orbita</span><span>BLUEPEAK</span><span>Inflectra</span><span>stratos*</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <div class="wrap">
+    <div class="kicker reveal"><span class="tag">AI diagrams</span></div>
+    <h2 class="reveal">Pixel-perfect diagrams,<br/>straight from plain text</h2>
+    <div class="split">
+      <div class="copy reveal">
+        <h3>Use text, code, or files as input</h3>
+        <p>Paste a prompt, drop in Terraform, or upload a design doc. The generator turns it into a clean, auto-laid-out diagram you can actually edit — shapes, groups, icons and all.</p>
+        <ul class="checks">
+          <li>Flowcharts, cloud architecture, ERDs, sequence diagrams</li>
+          <li>Groups, icons, and notation kept consistent</li>
+          <li>Everything lands as real, editable canvas objects</li>
+        </ul>
+      </div>
+      <div class="panel reveal">
+        <div class="panel-tabs"><span class="on">Text</span><span>Code</span><span>File</span></div>
+        <div class="fake-area">Create a deployment diagram:<br/><br/>1. Users hit an ALB over HTTPS<br/>2. ALB routes to an EKS cluster<br/>3. Services talk to RDS and ElastiCache<br/>4. Async jobs run through SQS workers</div>
+        <div class="chip-row">
+          <span class="chip">＋ Insert item</span>
+          <span class="chip">⤴ Add reference</span>
+          <span class="chip">✦ AI presets</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="split rev">
+      <div class="copy reveal">
+        <h3>Backed by a real infinite canvas</h3>
+        <p>Every result lands on a full editing canvas — not a static image. Drag, connect, group, restyle, and keep iterating with chat until it matches what's in your head.</p>
+        <ul class="checks">
+          <li>Keyboard-first editing with smart connectors</li>
+          <li>Undo history, autosave, PNG &amp; JSON export</li>
+          <li>Present mode for reviews and design docs</li>
+        </ul>
+      </div>
+      <div class="panel canvas-mock reveal">
+        <svg viewBox="0 0 420 240" width="100%" aria-hidden="true">
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8fa3c0"/></marker></defs>
+          <path d="M96 120 C 140 120, 150 70, 194 70" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#ah)"/>
+          <path d="M96 120 C 140 120, 150 170, 194 170" fill="none" stroke="#8fa3c0" stroke-width="1.6" marker-end="url(#ah)"/>
+          <path d="M306 70 C 340 70, 344 120, 368 120" fill="none" stroke="#FACC15" stroke-width="1.6" marker-end="url(#ah)"/>
+          <rect x="16" y="92" width="80" height="56" rx="10" fill="#2E4A6B" stroke="#9DB8DC"/>
+          <text x="56" y="124" text-anchor="middle" font-size="11" fill="#F5F7FA">Client</text>
+          <rect x="194" y="42" width="112" height="56" rx="10" fill="#5B3A72" stroke="#C084FC"/>
+          <text x="250" y="74" text-anchor="middle" font-size="11" fill="#F5F7FA">API Gateway</text>
+          <rect x="194" y="142" width="112" height="56" rx="10" fill="#3F6B4F" stroke="#86EFAC"/>
+          <text x="250" y="174" text-anchor="middle" font-size="11" fill="#F5F7FA">Workers</text>
+          <rect x="330" y="92" width="76" height="56" rx="27" fill="#6D4C41" stroke="#E0B092"/>
+          <text x="368" y="124" text-anchor="middle" font-size="11" fill="#F5F7FA">RDS</text>
+        </svg>
+        <div class="zoom-pill">113% ▾</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="templates" class="section alt">
+  <div class="wrap">
+    <div class="kicker reveal"><span class="tag">Templates</span></div>
+    <h2 class="reveal">Consistent output, every time</h2>
+    <p class="section-sub reveal">Ground the generator in your team's patterns so every diagram ships on-brand — notation, colors, and layout included.</p>
+    <div class="cards three reveal">
+      <div class="card">
+        <div class="card-ic">§</div>
+        <h4>Define rules</h4>
+        <p>Lock in naming and notation rules so shapes and labels always follow your team's conventions.</p>
+      </div>
+      <div class="card">
+        <div class="card-ic">◫</div>
+        <h4>Reference architectures</h4>
+        <p>Point at an approved reference — a prod VPC, a golden path — and stay close to it by default.</p>
+      </div>
+      <div class="card">
+        <div class="card-ic">◈</div>
+        <h4>Style presets</h4>
+        <p>Apply a shared style preset: palettes, group accents, icon sets, and connector behavior.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="agents" class="section">
+  <div class="wrap">
+    <div class="kicker reveal"><span class="tag">Agent-ready</span></div>
+    <h2 class="reveal">Build agents that draw</h2>
+    <p class="section-sub reveal">An MCP server gives Claude, Cursor, or your own agents full diagram CRUD — create, search, update, and export without touching the UI.</p>
+    <div class="hub reveal">
+      <div class="hub-node">
+        <svg viewBox="0 0 32 22" width="20" height="14"><polygon points="1,20 9,2 15,2 7,20" fill="#F45B5B"/><polygon points="13,20 21,2 27,2 19,20" fill="#3B82F6"/></svg>
+        eraser_mcp
+      </div>
+      <div class="hub-line" aria-hidden="true"></div>
+    </div>
+    <div class="cards four reveal">
+      <div class="card"><h4>Full diagram CRUD</h4><p>Create, search, update, and export diagrams from any MCP client.</p></div>
+      <div class="card"><h4>Code &amp; image inputs</h4><p>Ground results in your repo and screenshots, not just text prompts.</p></div>
+      <div class="card"><h4>Layout control</h4><p>Respect both content instructions and layout direction in one call.</p></div>
+      <div class="card"><h4>Tokens &amp; OAuth</h4><p>HTTP and stdio transports for interactive users and headless agents.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="microsites" class="section alt">
+  <div class="wrap">
+    <div class="kicker reveal"><span class="tag">Microsites</span></div>
+    <h2 class="reveal">Map entire systems and organizations</h2>
+    <div class="cards three reveal">
+      <div class="card">
+        <div class="card-ic">⤢</div>
+        <h4>Interactive drill-downs</h4>
+        <p>Zoom from a company-wide map into a single service without losing the thread.</p>
+      </div>
+      <div class="card">
+        <div class="card-ic">⟳</div>
+        <h4>Sources of truth</h4>
+        <p>Keep maps live by syncing from git, cloud accounts, and internal catalogs.</p>
+      </div>
+      <div class="card">
+        <div class="card-ic">▶</div>
+        <h4>Guided explainers</h4>
+        <p>Turn a static map into a walkthrough teammates can click through and learn from.</p>
+      </div>
+    </div>
+
+    <div class="quotes reveal">
+      <figure class="quote">
+        <blockquote>“We cut architecture-diagram work from days to minutes. The canvas feels like it was built for engineers instead of designers.”</blockquote>
+        <figcaption><span class="ava" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">MC</span><span><b>Maya Chen</b><br/><i>Principal Engineer, Nexlify</i></span></figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>“The generated output is shockingly usable. We spend our time reviewing instead of redrawing the same boxes.”</blockquote>
+        <figcaption><span class="ava" style="background:linear-gradient(135deg,#10b981,#2563eb)">DO</span><span><b>Daniel Okafor</b><br/><i>Staff Architect, Corevance</i></span></figcaption>
+      </figure>
+      <figure class="quote">
+        <blockquote>“Style presets keep the whole team on-brand. Nobody argues about arrow styles in review anymore.”</blockquote>
+        <figcaption><span class="ava" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)">SM</span><span><b>Sofia Marín</b><br/><i>DevOps Lead, DataSpire</i></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="enterprise" class="section">
+  <div class="wrap">
+    <div class="kicker reveal"><span class="tag">Enterprise</span></div>
+    <h2 class="reveal">Secure and governed by default</h2>
+    <p class="section-sub reveal">Built for the security review — the controls your infosec team expects, ready on day one.</p>
+    <div class="cards three reveal">
+      <div class="card center">
+        <div class="badge-ring">AICPA<br/>SOC 2</div>
+        <h4>SOC 2 Type II</h4>
+        <p>Independently audited controls, with annual penetration testing.</p>
+      </div>
+      <div class="card center">
+        <div class="sso-mock"><span>Sign in with Google</span><span>Sign in with Microsoft</span><span><b>Email</b> + SSO</span></div>
+        <h4>SAML SSO</h4>
+        <p>Entra, Okta, and any SAML 2.0 provider. Google or email sign-up too.</p>
+      </div>
+      <div class="card center">
+        <div class="seg-mock"><span class="on">Multi-tenant</span><span>Single-tenant</span><span>Self-hosted</span></div>
+        <h4>Flexible deployment</h4>
+        <p>Run in our cloud, a dedicated tenant, or your own infrastructure.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta" class="section">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <h2>Start diagramming in seconds</h2>
+      <p>Free while you explore. Your canvas is saved locally — no account required.</p>
+      <a class="btn primary big" href="app.html">Open the canvas</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 22" width="24" height="17"><polygon points="1,20 9,2 15,2 7,20" fill="#F45B5B"/><polygon points="13,20 21,2 27,2 19,20" fill="#3B82F6"/></svg>
+        <span>eraser</span>
+      </a>
+      <p>AI-powered diagramming for engineering teams. A faithful, from-scratch clone built for learning.</p>
+    </div>
+    <div class="foot-col"><h5>Use cases</h5><a href="app.html">Architecture diagrams</a><a href="app.html">Flowcharts</a><a href="app.html">ERDs</a><a href="app.html">Design docs</a></div>
+    <div class="foot-col"><h5>Product</h5><a href="#features">AI diagrams</a><a href="#agents">Agents &amp; MCP</a><a href="#microsites">Microsites</a><a href="#templates">Templates</a></div>
+    <div class="foot-col"><h5>Resources</h5><a href="#features">How it works</a><a href="#enterprise">Security</a><a href="#cta">Pricing</a><a href="app.html">Open canvas</a></div>
+    <div class="foot-col"><h5>About</h5><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Contact</a></div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 Eraser Clone. An original re-implementation for demo purposes — not affiliated with any commercial product.</span>
+  </div>
+</footer>
+
+<script src="landing.js"></script>
+</body>
+</html>
