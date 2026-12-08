@@ -1,8 +1,5 @@
 name: ShipForge Pipeline
 'on':
-  push:
-    branches:
-    - shipforge/phase1-activation
   workflow_dispatch: {}
 permissions:
   contents: read
@@ -11,7 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-    - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+    - &id001
+      uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       with:
         persist-credentials: false
         ref: c415a8af335cbdd474b3eed776f897433a0450ce
@@ -37,10 +35,7 @@ jobs:
     needs:
     - pipeline
     steps:
-    - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-      with:
-        persist-credentials: false
-        ref: c415a8af335cbdd474b3eed776f897433a0450ce
+    - *id001
     - uses: docker/build-push-action@ca052bb54ab0790a636c9b5f226502c73d547a25
       with:
         context: .
@@ -82,8 +77,10 @@ jobs:
         request = {key: os.environ[''GITHUB_'' + key.upper()] for key in (''repository'',
         ''sha'', ''run_id'', ''run_attempt'', ''workflow_ref'')}
 
-        request.update(environment=''staging'', source_commit=''c415a8af335cbdd474b3eed776f897433a0450ce'',
-        artifact=''shipforge-image-'' + os.environ[''GITHUB_RUN_ATTEMPT''])
+        source_commit = ''c415a8af335cbdd474b3eed776f897433a0450ce'' or os.environ[''GITHUB_SHA'']
+
+        request.update(environment=''staging'', source_commit=source_commit, artifact=''shipforge-image-''
+        + os.environ[''GITHUB_RUN_ATTEMPT''])
 
         path = pathlib.Path(os.environ[''RUNNER_TEMP'']) / ''staging-request.json''
 
